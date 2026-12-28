@@ -11,6 +11,7 @@ export const ExampleStoryList = [
   { path: 'cyp3a4', name: 'CYP3A4', format: 'mvsx' },
   { path: 'emdb-maps', name: 'EMDB Composite Maps', format: 'mvsx' },
   { path: 'subtomograms', name: 'Subtomogram Averages', format: 'mvsx' },
+  { path: 'fbpap', name: 'Metamorphosis of FBPA/P', format: 'mvsx' },
   { path: 'mvs-features', name: 'MolViewSpec Features', format: 'mvsx' },
   { path: 'mvs-examples', name: 'MolViewSpec Basics', format: 'mvsj' },
   { path: 'simple', name: 'Simple', format: 'mvsj' },
